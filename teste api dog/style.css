@@ -1,0 +1,15 @@
+#card{
+
+    background-color: cornflowerblue;
+    height: 400px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#imagemDog{
+
+    height: 90%;
+    width: 90%;
+}
